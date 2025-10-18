@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Live Analysis</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav class="sidebar">
+        <h2 class="logo">Analyzer</h2>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="phishing.html">Phishing Detector</a></li>
+            <li><a href="deepfake.html">Deepfake Detector</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="learn.html">Learn More</a></li>
+        </ul>
+    </nav>
+    <main class="main-content">
+        <div class="container">
+            <h1>Analyzing... Please Wait</h1>
+            <p id="analysis-status">The system is currently processing your request. The graph below shows the threat index in real-time.</p>
+            <div style="height: 400px; margin-top: 30px;">
+                <canvas id="liveAnalysisChart"></canvas>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

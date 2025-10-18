@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Analysis Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav class="sidebar">
+        <h2 class="logo">Analyzer</h2>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="phishing.html">Phishing Detector</a></li>
+            <li><a href="deepfake.html">Deepfake Detector</a></li>
+            <li><a href="dashboard.html" class="active">Dashboard</a></li>
+            <li><a href="learn.html">Learn More</a></li>
+        </ul>
+    </nav>
+    <main class="main-content">
+        <div class="container">
+            <h1>Analysis Results</h1>
+            <p>This dashboard shows the results from the most recent scan.</p>
+            <div class="dashboard-grid">
+                <div class="dashboard-card">
+                    <h3>Overall Threat Score</h3>
+                    <p id="threat-score">N/A</p>
+                </div>
+                <div class="dashboard-card">
+                    <h3>Analysis Type</h3>
+                    <p id="analysis-type">N/A</p>
+                </div>
+                <div class="dashboard-card">
+                    <h3>Recommendation</h3>
+                    <p id="recommendation">N/A</p>
+                </div>
+            </div>
+            <div class="dashboard-grid">
+                <div class="dashboard-card" style="grid-column: 1 / -1;">
+                    <h3>Threat Breakdown</h3>
+                    <div style="height: 300px;">
+                        <canvas id="breakdownChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Phishing Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="sidebar">
+        <h2 class="logo">Analyzer</h2>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="phishing.html" class="active">Phishing Detector</a></li>
+            <li><a href="deepfake.html">Deepfake Detector</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="learn.html">Learn More</a></li>
+        </ul>
+    </nav>
+    <main class="main-content">
+        <div class="container">
+            <h1>Phishing Email Analyzer</h1>
+            <p>Paste the full content of a suspicious email below. The system will simulate an analysis for common phishing indicators.</p>
+            <textarea id="email-input" placeholder="Paste email content here..."></textarea>
+            <button class="btn" onclick="startPhishingAnalysis()">Start Analysis</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
